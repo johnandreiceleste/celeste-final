@@ -1,0 +1,9 @@
+<h1>REGISTRATION</h1>
+
+<form action="/users/registration" method="post">
+    Username: <input type="text" name="username" value="<%= formData?.username || '' %>"> <br>
+    <p style="color:red"><%= errors?.username || '' %></p><br>
+    Password: <input type="text" name="password" value="<%= formData?.password || '' %>"> <br>
+    <p style="color:red"><%= errors?.password || '' %></p><br>
+    <button type="submit">Register</button>
+</form>
